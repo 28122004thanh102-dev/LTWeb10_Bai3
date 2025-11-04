@@ -1,0 +1,18 @@
+﻿@{
+    ViewBag.Title = "HienThiTheoLoai";
+}
+
+@model IEnumerable<LTWeb_Bai3.Models.SanPham>
+
+<h2>@ViewBag.TenLoai</h2>
+
+<div class="row">
+    @foreach (var sp in Model)
+    {
+        <div class="col-md-3 text-center">
+            <img src="@Url.Content("~/Content/Images/" + sp.Hinh)" width="120" />
+            <p>@sp.TenSP</p>
+            <p>Giá: @sp.Gia.ToString("N0") đ</p>
+        </div>
+    }
+</div>

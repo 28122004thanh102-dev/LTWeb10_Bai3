@@ -1,0 +1,13 @@
+﻿@{
+    ViewBag.Title = "DanhMuc";
+}
+@model IEnumerable<LTWeb_Bai3.Models.LoaiSanPham>
+
+<ul>
+    @foreach (var item in Model)
+    {
+        <li>
+            @Html.ActionLink(item.TenLoai, "HienThiTheoLoai", "Home", new { id = item.MaLoai }, null)
+        </li>
+    }
+</ul>
